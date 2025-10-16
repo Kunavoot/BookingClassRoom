@@ -10,7 +10,7 @@ const Header = () => {
         </h1>
 
         <div className="absolute right-0 top-0 mr-10 content-center h-3/20">
-          <h2 className="text-xl text-[#7C3636]">คุณ xxxxxx xxxxxx</h2>
+          <h2 className="text-xl text-[#7C3636]">คุณ คุณาวุฒิ xxxxxx</h2>
         </div>
       </div>
     </>
